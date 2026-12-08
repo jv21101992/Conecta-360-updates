@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "applicationId": "cl.conecta360.launcher",
+  "channel": "beta",
+  "enabled": false,
+  "versionCode": 7,
+  "versionName": "2.0.1",
+  "apkUrl": "",
+  "sha256": "",
+  "mandatory": false,
+  "releaseNotes": "Canal de pruebas Beta CONECTA 360."
+}
