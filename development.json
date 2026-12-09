@@ -1,12 +1,13 @@
+
 {
   "schemaVersion": 1,
   "applicationId": "cl.conecta360.launcher",
   "channel": "development",
-  "enabled": false,
-  "versionCode": 7,
-  "versionName": "2.0.1",
-  "apkUrl": "",
-  "sha256": "",
+  "enabled": true,
+  "versionCode": 9,
+  "versionName": "2.0.2-dev.1",
+  "apkUrl": "https://github.com/jv21101992/Conecta-360-updates/releases/download/v2.0.2-dev.1/app-release.apk",
+  "sha256": "7b2fccd3a0a045edc51c9cdc43fdf4467cf2980d412bbf5652c2ea89489744da",
   "mandatory": false,
-  "releaseNotes": "Canal de desarrollo CONECTA 360."
+  "releaseNotes": "Primera prueba oficial del sistema Auto Update de CONECTA 360. Actualizacion experimental del canal Development."
 }
