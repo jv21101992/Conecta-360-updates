@@ -1,12 +1,13 @@
+
 {
   "schemaVersion": 1,
   "applicationId": "cl.conecta360.launcher",
   "channel": "development",
-  "enabled": true,
-  "versionCode": 10,
-  "versionName": "2.0.2-dev.2",
-  "apkUrl": "https://github.com/jv21101992/Conecta-360-updates/releases/download/v2.0.2-dev.2/app-release.apk",
-  "sha256": "725705028669ba5a4fcab111249036ecd999f6f24d3d3e36293f3ab4cf780f1f",
+  "enabled": false,
+  "versionCode": 12,
+  "versionName": "2.0.2-dev.4",
+  "apkUrl": "https://github.com/jv21101992/Conecta-360-updates/releases/download/v2.0.2-dev.4/app-release.apk",
+  "sha256": "6d09a5d315528938728643b6398670d69770ee569a65edd9fc5d5edeeda7c065",
   "mandatory": false,
-  "releaseNotes": "Prueba controlada de Auto Update y diagnostico de accesibilidad Android 14."
+  "releaseNotes": "Prueba experimental Session Installer con confirmacion del usuario y validacion de seguridad."
 }
