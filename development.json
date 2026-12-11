@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "applicationId": "cl.conecta360.launcher",
   "channel": "development",
-  "enabled": false,
+  "enabled": true,
   "versionCode": 13,
   "versionName": "2.0.2-dev.5",
   "apkUrl": "https://github.com/jv21101992/Conecta-360-updates/releases/download/v2.0.2-dev.5/app-release.apk",
