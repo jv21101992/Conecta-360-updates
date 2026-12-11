@@ -4,10 +4,10 @@
   "applicationId": "cl.conecta360.launcher",
   "channel": "development",
   "enabled": false,
-  "versionCode": 12,
-  "versionName": "2.0.2-dev.4",
-  "apkUrl": "https://github.com/jv21101992/Conecta-360-updates/releases/download/v2.0.2-dev.4/app-release.apk",
-  "sha256": "6d09a5d315528938728643b6398670d69770ee569a65edd9fc5d5edeeda7c065",
+  "versionCode": 13,
+  "versionName": "2.0.2-dev.5",
+  "apkUrl": "https://github.com/jv21101992/Conecta-360-updates/releases/download/v2.0.2-dev.5/app-release.apk",
+  "sha256": "6eb2df43e51843b3a8f208e1d48ec5ea6c1123f84d2cddb97b6ffcd3fd7d550b",
   "mandatory": false,
-  "releaseNotes": "Prueba experimental Session Installer con confirmacion del usuario y validacion de seguridad."
+  "releaseNotes": "Prueba experimental Smart Auto Restart con recuperacion del launcher, confirmacion de visibilidad y notificacion alternativa."
 }
